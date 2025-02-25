@@ -10,4 +10,4 @@
 **Expected:** Total reflects 3x unit price
 **Actual:** Total stays at 1x unit price until page refresh
 
-**Status:** Open
+**Status:** Fixed (verified in build 2.3.1)
