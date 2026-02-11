@@ -7,3 +7,4 @@
 - [ ] Checkout + payment
 - [ ] Profile update
 - [ ] Search + filters
+- Update regression checklist with mobile items
