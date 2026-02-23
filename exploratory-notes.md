@@ -4,3 +4,6 @@
 
 ## Add regression checklist for mobile app
 - documented
+
+## Add exploratory notes: accessibility
+- documented
