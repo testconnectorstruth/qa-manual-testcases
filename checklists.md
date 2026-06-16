@@ -9,3 +9,4 @@
 - [ ] Search + filters
 - Update regression checklist with mobile items
 - Add smoke test checklist for releases
+- Add exploratory testing notes for Q2
